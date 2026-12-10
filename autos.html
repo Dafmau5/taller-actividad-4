@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta name="description" content="Autos y Servicios: información sobre vehículos y servicios automotrices.">
+
+    <title>Autos | Autos y Servicios</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="bi bi-car-front-fill me-2"></i>
+                AUTOS Y SERVICIOS
+            </a>
+
+            <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal"
+                aria-expanded="false"
+                aria-label="Abrir menú"
+            >
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" data-page="inicio" href="index.html">
+                            Inicio
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" data-page="autos" href="autos.html">
+                            Autos
+                        </a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+
+                        <a
+                            class="nav-link dropdown-toggle"
+                            href="#"
+                            id="serviciosDropdown"
+                            role="button"
+                            data-bs-toggle="dropdown"
+                            aria-expanded="false"
+                        >
+                            Servicios
+                        </a>
+
+                        <ul
+                            class="dropdown-menu dropdown-menu-end"
+                            aria-labelledby="serviciosDropdown"
+                        >
+                            <li>
+                                <a class="dropdown-item" data-page="mantenimiento" href="Mantenimiento.html">
+                                    Mantenimiento
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" data-page="montallantas" href="Montallantas.html">
+                                    Montallantas
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" data-page="alineacion" href="Alineacion.html">
+                                    Alineación
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" data-page="balanceo" href="Balanceo.html">
+                                    Balanceo
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" data-page="contacto" href="contactos.html">
+                            Contacto
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <header class="hero container-fluid">
+        <div class="container text-center">
+
+            <span class="eyebrow">
+                ACTIVIDAD 4 · SITIO WEB
+            </span>
+
+            <h1>
+                Nuestros autos
+            </h1>
+
+            <p class="lead mb-0">
+                Una pequeña galería de vehículos.
+            </p>
+
+        </div>
+    </header>
+
+
+    <main class="container py-4 py-lg-5">
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <article class="vehicle-card h-100">
+
+                    <img
+                        src="imagenes/auto1.jpg"
+                        alt="Automóvil 1"
+                        onerror="this.style.display='none'"
+                    >
+
+                    <div class="p-3">
+                        <h2>Automóvil 1</h2>
+                        <p>Vehículo de referencia para nuestra galería.</p>
+                    </div>
+
+                </article>
+            </div>
+
+
+            <div class="col-md-4">
+                <article class="vehicle-card h-100">
+
+                    <img
+                        src="imagenes/auto2.jpg"
+                        alt="Automóvil 2"
+                        onerror="this.style.display='none'"
+                    >
+
+                    <div class="p-3">
+                        <h2>Automóvil 2</h2>
+                        <p>Conoce diferentes tipos de vehículos.</p>
+                    </div>
+
+                </article>
+            </div>
+
+
+            <div class="col-md-4">
+                <article class="vehicle-card h-100">
+
+                    <img
+                        src="imagenes/auto3.jpg"
+                        alt="Automóvil 3"
+                        onerror="this.style.display='none'"
+                    >
+
+                    <div class="p-3">
+                        <h2>Automóvil 3</h2>
+                        <p>Imágenes ilustrativas de automóviles.</p>
+                    </div>
+
+                </article>
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <footer class="site-footer">
+        <div class="container text-center">
+
+            <p class="mb-1">
+                © <span id="anioActual"></span> Autos y Servicios
+            </p>
+
+            <small>
+                Proyecto académico · Actividad 4
+            </small>
+
+        </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
